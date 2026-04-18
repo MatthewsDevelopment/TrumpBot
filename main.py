@@ -15,7 +15,7 @@ client.remove_command("help")
 @client.event
 async def on_ready():
     await client.change_presence(status=discord.Status.do_not_disturb, activity=discord.Game('with my wall'))
-    print("Trump Bot is ready")
+    print("Trump Bot [Discord] Bot is Ready")
 
 @client.command()
 async def help(ctx):
@@ -30,6 +30,7 @@ async def ping(ctx):
 async def info(ctx):
     embed = discord.Embed(title="Trump Bot Information", description="I am trump bot. I was coded for sh!ts and giggles. Originally coded with Python 3.5.3/3.7.x but now coded with Python 3.10.11 and developed by matthewsdevelopment", color=(16711680))
     embed.add_field(name="Stats", value=f"Latency: {round(client.latency * 1000)}ms", inline=False)
+    embed.add_field(name="Links", value=f"Source Code: https://github.com/MatthewsDevelopment/TrumpBot", inline=False)
     embed.add_field(name="Disclaimer", value="THIS BOT WAS MADE AS A JOKE AND SHOULD NOT BE TAKEN TOO SERIOUSLY. ANYTHING SAID IN THIS BOT DOES NOT SHARE MY REAL POLITICAL OPINION  WITH DONALD TRUMP.", inline=False)
     await ctx.send(embed=embed)
 
@@ -111,6 +112,7 @@ async def wall(ctx):
 
 
 
+// Change this to your actual Discord user IDs
 matthewdevstaff = [815684414045552680, 724723809218723970]
 
 @client.command()
